@@ -1,0 +1,17 @@
+# IDE / OS
+.idea/
+.DS_Store
+*.swp
+
+# Go / build artifacts
+/caddy
+/lock
+*.test
+*.out
+coverage.txt
+
+# Local secrets / state
+.env
+*.env
+secrets/
+data/
